@@ -1,0 +1,76 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,40,85,0.6), rgba(0,40,85,0.6)),
+    url('https://images.unsplash.com/photo-1581090465368-4c1b4b9c1c48?w=1600') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Service Cards */
+.service-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact */
+form input, form textarea {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+}
+form button {
+  border-radius: 8px;
+}
+
+/* Valued Partners Section */
+#partners {
+  background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+}
+
+.partner-logo {
+  max-width: 160px;
+  max-height: 80px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: all 0.3s ease-in-out;
+}
+
+.partner-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+ .partner-logo {
+    max-width: 100%;
+    height: 100px;
+    object-fit: contain;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .partner-logo:hover {
+    transform: scale(1.08);
+  }
+
+  #partners .section-title {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #003366;
+  }
+
+/* Footer */
+footer {
+  background-color: #001a33;
+}
